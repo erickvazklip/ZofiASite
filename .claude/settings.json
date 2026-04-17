@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/erickvazquez/Library/CloudStorage/GoogleDrive-erickvazklip@gmail.com/Mi unidad/Zofia/**)",
+      "Bash(curl -s http://localhost:5174)",
+      "Bash(curl -s http://localhost:5175)",
+      "Bash(npx tsc *)",
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(git config *)"
+    ],
+    "additionalDirectories": [
+      "/Users/erickvazquez/Library/CloudStorage/GoogleDrive-erickvazklip@gmail.com/Mi unidad/Zofia/DNA/Logos"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-teal: #00C5A3;
+  --color-teal-dark: #009E84;
+  --color-teal-light: #00E5BF;
+  --color-teal-pale: #E6FAF7;
+  --color-slate-ai: #6B7F8A;
+  --color-slate: #3D4F5C;
+  --color-slate-dark: #2A3840;
+  --color-night: #0D0D0F;
+  --color-dark: #1C2B33;
+  --color-surface: #F4F6F7;
+  --color-border: #DDE3E7;
+}
+
+:root {
+  /* Teal Brand Colors */
+  --color-teal:         #00C5A3;
+  --color-teal-dark:    #009E84;
+  --color-teal-light:   #00E5BF;
+  --color-teal-pale:    #E6FAF7;
+
+  /* Slate / Text */
+  --color-slate-ai:     #6B7F8A;
+  --color-slate:        #3D4F5C;
+  --color-slate-dark:   #2A3840;
+
+  /* Backgrounds */
+  --color-night:        #0D0D0F;
+  --color-dark:         #1C2B33;
+  --color-surface:      #F4F6F7;
+  --color-border:       #DDE3E7;
+
+  /* Gradient */
+  --gradient-teal: linear-gradient(135deg, #009E84, #00C5A3);
+}
+
+body {
+  background-color: var(--color-night);
+  color: var(--color-surface);
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Utilidad Glassmorphism Obligatoria */
+.glass-panel {
+  background: rgba(28, 43, 51, 0.4); /* Basado en --color-dark */
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(107, 127, 138, 0.2); /* Basado en --color-slate-ai */
+  border-radius: 24px;
+}
+
